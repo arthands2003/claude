@@ -1,0 +1,85 @@
+{
+ "tdmwaqa0et7hdc": {
+  "by": "u_MbEO2NdoTBjtFcz0ycBokg",
+  "createdAt": 1794317443733,
+  "done": true,
+  "doneAt": 1794354905743,
+  "due": "",
+  "kind": "거래명세서 작성",
+  "text": "웨이브트리 거래명세서 작성",
+  "updatedAt": 1794354905743
+ },
+ "tdmwaqa8yt85bi": {
+  "createdAt": 1794317454821,
+  "done": true,
+  "doneAt": 1794317699661,
+  "text": "웨이브트리",
+  "updatedAt": 1794317699661
+ },
+ "tdmwaqbwzq3f1g": {
+  "createdAt": 1794317532614,
+  "done": true,
+  "doneAt": 1794437312292,
+  "text": "두리기업 계산서 발행",
+  "updatedAt": 1794437312292
+ },
+ "tdmwaqdir95xie": {
+  "createdAt": 1794317607478,
+  "done": true,
+  "doneAt": 1794317727173,
+  "text": "두리 기업 견적서",
+  "updatedAt": 1794317727173
+ },
+ "tdmwaqi6jxr7ez": {
+  "createdAt": 1794317824941,
+  "done": true,
+  "doneAt": 1794437314444,
+  "text": "테크로스 결재 요청",
+  "updatedAt": 1794437314444
+ },
+ "tdmwaqin8mcg5q": {
+  "createdAt": 1794317846566,
+  "done": false,
+  "text": "망고 부스트 견적서 작성하기",
+  "updatedAt": 1794317846566
+ },
+ "tdmwaqk506vwbx": {
+  "createdAt": 1794317916246,
+  "done": true,
+  "doneAt": 1794437319732,
+  "text": "MHS 견적확인",
+  "updatedAt": 1794437319732
+ },
+ "tdmwaqkewepbec": {
+  "createdAt": 1794317929070,
+  "done": true,
+  "doneAt": 1794437321972,
+  "text": "직생(과학관) 신청 - 연제구청",
+  "updatedAt": 1794437321972
+ },
+ "tdmwbabnuyyab0": {
+  "createdAt": 1794351113098,
+  "done": false,
+  "text": "애트리 하부 아크릴 제작 하기",
+  "updatedAt": 1794835760674
+ },
+ "tdmwbaby8hg5ps": {
+  "createdAt": 1794351126545,
+  "done": true,
+  "doneAt": 1794437357652,
+  "text": "제이코 미팅하기 - 수출바우처건",
+  "updatedAt": 1794437357652
+ },
+ "tdmwbac8mxv8sm": {
+  "createdAt": 1794351140025,
+  "done": false,
+  "text": "발명진흥회 샘플 의뢰",
+  "updatedAt": 1794835770378
+ },
+ "tdmwcpntwsq8h7": {
+  "createdAt": 1794437341228,
+  "done": false,
+  "text": "공장등록 메일 보내고 전화하기",
+  "updatedAt": 1794835778081
+ }
+}
